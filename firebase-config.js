@@ -4,12 +4,13 @@
 // (These settings are not secret. Your security rules protect the data.)
 
 export const firebaseConfig = {
-  apiKey: "PASTE_HERE",
-  authDomain: "PASTE_HERE",
-  projectId: "PASTE_HERE",
-  storageBucket: "PASTE_HERE",
-  messagingSenderId: "PASTE_HERE",
-  appId: "PASTE_HERE"
+  apiKey: "AIzaSyCQwvJPPf4jXMDB0Wj1mPlbzhvcg_fw3vk",
+  authDomain: "lost-and-found-app-73010.firebaseapp.com",
+  projectId: "lost-and-found-app-73010",
+  storageBucket: "lost-and-found-app-73010.firebasestorage.app",
+  messagingSenderId: "575599957786",
+  appId: "1:575599957786:web:ee049bbfd5750441707ea3",
+  measurementId: "G-MDYZRM8F14"
 };
 
 // ===== STEP 6 (EXTRA): SWITCH ON AI PHOTO MATCHING =====
